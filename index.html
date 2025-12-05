@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NIKE FUTURE | Next Gen Footwear</title>
+
+    <!-- Google Fonts: Orbitron for headers, Inter for body -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Orbitron:wght@400;700;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor-glow"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">NIKE <span class="neon-text">FUTURE</span></div>
+        <ul class="nav-links">
+            <li><a href="#" class="active">Home</a></li>
+            <li><a href="#">New Drops</a></li>
+            <li><a href="#">Men</a></li>
+            <li><a href="#">Women</a></li>
+            <li><a href="#">Customize</a></li>
+        </ul>
+        <div class="nav-icons">
+            <button class="icon-btn">🔍</button>
+            <button class="icon-btn">🛒</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Slider -->
+    <header class="hero">
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <h1 class="glitch" data-text="AIR MAX 2090">AIR MAX 2090</h1>
+                        <p>Step into the future. The evolution of the icon.</p>
+                        <button class="cta-btn">Shop Now</button>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=1000&auto=format&fit=crop"
+                            alt="Nike Air Max Red">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <h1 class="glitch" data-text="JORDAN RETRO">JORDAN RETRO</h1>
+                        <p>Legacy meets innovation. Defy gravity.</p>
+                        <button class="cta-btn">Shop Now</button>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1515955656352-a1fa3ffcd111?q=80&w=1000&auto=format&fit=crop"
+                            alt="Nike Blue">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide">
+                    <div class="slide-content">
+                        <h1 class="glitch" data-text="NIKE ADAPT">NIKE ADAPT</h1>
+                        <p>Power lacing. The future of fit.</p>
+                        <button class="cta-btn">Shop Now</button>
+                    </div>
+                    <div class="slide-image">
+                        <img src="https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?q=80&w=1000&auto=format&fit=crop"
+                            alt="Nike Air Max Orange">
+                        <div class="image-glow"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+            <div class="swiper-button-next"></div>
+            <div class="swiper-button-prev"></div>
+        </div>
+    </header>
+
+    <!-- Product Grid -->
+    <section class="products">
+        <h2 class="section-title">TRENDING <span class="neon-text">NOW</span></h2>
+        <div class="product-grid">
+            <!-- Product Card 1 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1552346154-21d32810aba3?q=80&w=1000&auto=format&fit=crop"
+                        alt="Nike Running">
+                </div>
+                <div class="card-info">
+                    <h3>Nike Zoom Fly</h3>
+                    <p class="price">$160.00</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product Card 2 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1606107557195-0e29a4b5b4aa?q=80&w=1000&auto=format&fit=crop"
+                        alt="Nike Green">
+                </div>
+                <div class="card-info">
+                    <h3>Nike Dunk Low</h3>
+                    <p class="price">$110.00</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+            <!-- Product Card 3 -->
+            <div class="product-card">
+                <div class="card-image">
+                    <img src="https://images.unsplash.com/photo-1491553895911-0055eca6402d?q=80&w=1000&auto=format&fit=crop"
+                        alt="Nike Black">
+                </div>
+                <div class="card-info">
+                    <h3>Nike Free Run</h3>
+                    <p class="price">$100.00</p>
+                    <button class="add-btn">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nike Football Section -->
+    <section class="football-section reveal">
+        <h2 class="section-title">NIKE <span class="neon-text">FOOTBALL</span></h2>
+        <div class="swiper footballSwiper">
+            <div class="swiper-wrapper">
+                <!-- Slide 1 -->
+                <div class="swiper-slide football-slide">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="https://www.soccerbible.com/media/2826/nike_mercurial_superfly_launch_img1a.jpg"
+                                alt="Mercurial Superfly">
+                        </div>
+                        <div class="card-info">
+                            <h3>MERCURIAL SUPERFLY</h3>
+                            <p class="price">Fast by Nature.</p>
+                            <button class="add-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="swiper-slide football-slide">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="https://www.soccerbible.com/media/143621/black-phantom-7-min.jpg"
+                                alt="Phantom GX">
+                        </div>
+                        <div class="card-info">
+                            <h3>PHANTOM GX</h3>
+                            <p class="price">Precision Redefined.</p>
+                            <button class="add-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="swiper-slide football-slide">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="https://www.soccerbible.com/media/176474/r105-min.jpg" alt="Tiempo Legend">
+                        </div>
+                        <div class="card-info">
+                            <h3>TIEMPO LEGEND</h3>
+                            <p class="price">Touch of Class.</p>
+                            <button class="add-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="swiper-slide football-slide">
+                    <div class="product-card">
+                        <div class="card-image">
+                            <img src="https://www.soccerbible.com/media/66569/1-nike-mercurial-vapor-360-black.jpg"
+                                alt="Mercurial Vapor">
+                        </div>
+                        <div class="card-info">
+                            <h3>MERCURIAL VAPOR</h3>
+                            <p class="price">Explosive Speed.</p>
+                            <button class="add-btn">Shop Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="swiper-pagination"></div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter reveal">
+        <div class="newsletter-container">
+            <h2>JOIN THE <span class="neon-text">FUTURE</span></h2>
+            <p>Get exclusive access to new drops and innovation updates.</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="cta-btn">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-logo">NIKE <span class="neon-text">FUTURE</span></div>
+            <div class="footer-links">
+                <div class="link-group">
+                    <h4>Shop</h4>
+                    <a href="#">New Releases</a>
+                    <a href="#">Men</a>
+                    <a href="#">Women</a>
+                    <a href="#">Customize</a>
+                </div>
+                <div class="link-group">
+                    <h4>About</h4>
+                    <a href="#">News</a>
+                    <a href="#">Careers</a>
+                    <a href="#">Investors</a>
+                    <a href="#">Sustainability</a>
+                </div>
+                <div class="link-group">
+                    <h4>Support</h4>
+                    <a href="#">Order Status</a>
+                    <a href="#">Shipping</a>
+                    <a href="#">Returns</a>
+                    <a href="#">Contact Us</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Nike Future. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="main.js"></script>
+</body>
+
+</html>
